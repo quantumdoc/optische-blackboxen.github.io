@@ -1,0 +1,179 @@
+{
+  "exportVersion": 2,
+  "exportedAt": "2026-12-09T07:18:33.048Z",
+  "quiz": {
+    "name": "Reflexionsgesetz Warm-Up",
+    "description": "Teste dein Wissen zum Reflexionsgesetz!",
+    "showLeaderboard": true,
+    "enableLearningDebrief": true,
+    "enablePeerInstruction": true,
+    "allowCustomNicknames": true,
+    "defaultTimer": 20,
+    "timerScaleByDifficulty": false,
+    "enableTimerAccommodation": true,
+    "enableSoundEffects": true,
+    "enableRewardEffects": true,
+    "enableMotivationMessages": true,
+    "enableEmojiReactions": true,
+    "showQuestionTypeIndicators": true,
+    "anonymousMode": false,
+    "teamMode": false,
+    "teamCount": 2,
+    "teamAssignment": "AUTO",
+    "teamNames": [],
+    "backgroundMusic": null,
+    "nicknameTheme": "MIDDLE_SCHOOL",
+    "bonusTokenCount": null,
+    "readingPhaseEnabled": false,
+    "shuffleAnswerOptions": true,
+    "sourceQuizId": "081f3f21-8804-4f9d-882e-d78f232d0442",
+    "questions": [
+      {
+        "text": "In welcher Abbildung sind der einfallende und der zugehörige reflektierte Strahl richtig dargestellt?\n![Reflexionswinkel1](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref1.jpg)",
+        "type": "SINGLE_CHOICE",
+        "difficulty": "MEDIUM",
+        "order": 0,
+        "answers": [
+          {
+            "text": "A\n![A1](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref2.jpg)",
+            "isCorrect": false
+          },
+          {
+            "text": "B\n![A2](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref3.jpg)",
+            "isCorrect": true
+          },
+          {
+            "text": "C\n![Antwort 3](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref4.jpg)",
+            "isCorrect": false
+          },
+          {
+            "text": "D\n![Antwort 4](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref5.jpg)",
+            "isCorrect": false
+          }
+        ],
+        "skipReadingPhase": false,
+        "ratingMin": null,
+        "ratingMax": null,
+        "ratingLabelMin": null,
+        "ratingLabelMax": null,
+        "confidenceEnabled": false,
+        "confidenceLabelLow": null,
+        "confidenceLabelHigh": null,
+        "shuffleAnswerOptions": true,
+        "enabled": true,
+        "sourceQuestionId": "713de4f7-d349-4b05-9ace-99c25c53bbd7"
+      },
+      {
+        "text": "In welcher Abbildung sind der einfallende und der zugehörige reflektierte Strahl richtig dargestellt?\n![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref6.jpg)",
+        "type": "SINGLE_CHOICE",
+        "difficulty": "EASY",
+        "order": 1,
+        "answers": [
+          {
+            "text": "A![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref7.jpg)",
+            "isCorrect": true
+          },
+          {
+            "text": "B![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref8.jpg)",
+            "isCorrect": false
+          },
+          {
+            "text": "C![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref9.jpg)",
+            "isCorrect": false
+          },
+          {
+            "text": "D![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Ref10.jpg)",
+            "isCorrect": false
+          }
+        ],
+        "skipReadingPhase": false,
+        "ratingMin": null,
+        "ratingMax": null,
+        "ratingLabelMin": null,
+        "ratingLabelMax": null,
+        "confidenceEnabled": true,
+        "confidenceLabelLow": "sehr unsicher",
+        "confidenceLabelHigh": "absolut sicher",
+        "shuffleAnswerOptions": true,
+        "enabled": true,
+        "sourceQuestionId": "acfab569-6243-4ac6-8d50-77e384510583"
+      },
+      {
+        "text": "In welcher Abbildung sind der einfallende und der zugehörige reflektierte und transmittierte Strahl richtig dargestellt?\n![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil1.jpg)",
+        "type": "SINGLE_CHOICE",
+        "difficulty": "MEDIUM",
+        "order": 2,
+        "answers": [
+          {
+            "text": "![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil3.jpg)",
+            "isCorrect": false
+          },
+          {
+            "text": "![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil4.jpg)",
+            "isCorrect": false
+          },
+          {
+            "text": "![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil2.jpg)",
+            "isCorrect": true
+          },
+          {
+            "text": "![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil5.jpg)",
+            "isCorrect": false
+          }
+        ],
+        "skipReadingPhase": false,
+        "ratingMin": null,
+        "ratingMax": null,
+        "ratingLabelMin": null,
+        "ratingLabelMax": null,
+        "confidenceEnabled": false,
+        "confidenceLabelLow": null,
+        "confidenceLabelHigh": null,
+        "shuffleAnswerOptions": true,
+        "enabled": false,
+        "sourceQuestionId": "9c3c0127-92d7-4c67-a041-7f7813fd8d94"
+      },
+      {
+        "text": "In welcher Abbildung sind der einfallende und der zugehörige reflektierte und der transmittierte Strahl richtig dargestellt?\n![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil6.jpg)",
+        "type": "SINGLE_CHOICE",
+        "difficulty": "MEDIUM",
+        "order": 3,
+        "answers": [
+          {
+            "text": "![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil7.jpg)",
+            "isCorrect": true
+          },
+          {
+            "text": "![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil8.jpg)",
+            "isCorrect": false
+          },
+          {
+            "text": "![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil9.jpg)",
+            "isCorrect": false
+          },
+          {
+            "text": "![A](https://quantumdoc.github.io/optische-blackboxen.github.io/images/Teil10.jpg)",
+            "isCorrect": false
+          }
+        ],
+        "skipReadingPhase": false,
+        "ratingMin": null,
+        "ratingMax": null,
+        "ratingLabelMin": null,
+        "ratingLabelMax": null,
+        "confidenceEnabled": false,
+        "confidenceLabelLow": null,
+        "confidenceLabelHigh": null,
+        "shuffleAnswerOptions": true,
+        "enabled": false,
+        "sourceQuestionId": "ec63a89d-b226-4298-a92a-83b020868443"
+      }
+    ],
+    "learningObjectives": {
+      "schemaVersion": 1,
+      "quizId": "081f3f21-8804-4f9d-882e-d78f232d0442",
+      "revision": 0,
+      "objectives": []
+    }
+  }
+}
